@@ -406,6 +406,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0ce7134b9999ecaf8bcd65542e436736ef32ddca1b3e06094cb6ec5755203b80"
 
 [[package]]
+name = "foldhash"
+version = "0.1.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a0d2fde1f7b3d48b8395d5f2de76c18a528bd6a9cdde438df747bfcba3e05d6f"
+
+[[package]]
 name = "gemm"
 version = "0.18.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -594,6 +600,12 @@ name = "hashbrown"
 version = "0.15.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bf151400ff0baff5465007dd2f3e717f3fe502074ca563069ce3a6629d07b289"
+dependencies = [
+ "allocator-api2",
+ "equivalent",
+ "foldhash",
+ "rayon",
+]
 
 [[package]]
 name = "heck"
@@ -1173,7 +1185,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "57fe09249128b3173d092de9523eaa75136bf7ba85e0d69eca241c7939c933cc"
 dependencies = [
  "cfg-if",
- "hashbrown 0.14.5",
+ "hashbrown 0.15.2",
  "indexmap",
  "indoc",
  "libc",
@@ -1243,7 +1255,7 @@ dependencies = [
  "bytemuck",
  "faer",
  "faer-ext",
- "hashbrown 0.14.5",
+ "hashbrown 0.15.2",
  "indexmap",
  "itertools 0.13.0",
  "nalgebra",
@@ -1275,7 +1287,7 @@ dependencies = [
  "approx 0.5.1",
  "bitfield-struct",
  "bytemuck",
- "hashbrown 0.14.5",
+ "hashbrown 0.15.2",
  "indexmap",
  "itertools 0.13.0",
  "nalgebra",
@@ -1304,7 +1316,7 @@ dependencies = [
 name = "qiskit-qasm2"
 version = "2.0.0"
 dependencies = [
- "hashbrown 0.14.5",
+ "hashbrown 0.15.2",
  "num-bigint",
  "pyo3",
  "qiskit-circuit",
@@ -1315,7 +1327,7 @@ name = "qiskit-qasm3"
 version = "2.0.0"
 dependencies = [
  "ahash 0.8.11",
- "hashbrown 0.14.5",
+ "hashbrown 0.15.2",
  "indexmap",
  "oq3_semantics",
  "pyo3",
